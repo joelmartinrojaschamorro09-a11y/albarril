@@ -543,6 +543,15 @@ body,button,input{font-variant-numeric:lining-nums}
 .hero h1.arco>span{display:inline-block;white-space:nowrap}
 .hero h1.arco>span>span{display:inline-block;line-height:.86;vertical-align:baseline}
 @media (max-width:640px){.hero h1.arco{font-size:clamp(44px,14vw,72px)!important}}
+
+/* ===== v17 (dic 2026): mapa satélite y menos cosas encima ===== */
+.mapcard iframe{filter:none;height:calc(100% + 200px);margin-top:-200px}  /* se esconde la tarjeta de Google de arriba */
+.map-tag{left:14px;bottom:34px;padding:10px 14px;max-width:none;box-shadow:0 10px 24px -12px #000}
+.map-tag b{font-size:15px;letter-spacing:.06em}
+.map-tag span{font-size:12px}
+.map-tag br{display:none}
+.map-tag a{margin:0 0 0 10px;font-size:11px}
+@media (max-width:640px){.map-tag{left:10px;bottom:30px;padding:8px 12px}.map-tag b{font-size:13px}.map-tag span{display:none}}
 </style>
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"Restaurant","name":"AL BARRIL – Meats and Burgers","servesCuisine":["Carnes ahumadas","Hamburguesas","Comida colombiana"],"address":{"@type":"PostalAddress","streetAddress":"Plazoleta Morasurco Gourmet, Calle 20 #40-105","addressLocality":"Pasto","addressRegion":"Nariño","addressCountry":"CO"},"telephone":"+57 316 207 7493","sameAs":["https://www.instagram.com/albarril.pasto/"],"openingHours":"Mo-Su 12:00-23:00","priceRange":"$$","paymentAccepted":"Efectivo, Nequi, Tarjeta"}</script>
 </head>
@@ -642,7 +651,7 @@ body,button,input{font-variant-numeric:lining-nums}
   </div>
   <div class="mapwrap reveal d1">
    <a class="mapcard" href="https://www.google.com/maps/search/?api=1&amp;query=Plazoleta+Morasurco+Gourmet+Pasto" target="_blank" rel="noopener" aria-label="Abrir la ubicación en Google Maps">
-    <iframe title="Mapa de la Plazoleta Morasurco Gourmet" src="https://maps.google.com/maps?q=Plazoleta%20Morasurco%20Gourmet%2C%20Pasto%2C%20Nari%C3%B1o&amp;z=16&amp;output=embed" loading="lazy" referrerpolicy="no-referrer-when-downgrade" tabindex="-1"></iframe>
+    <iframe title="Mapa de la Plazoleta Morasurco Gourmet" src="https://maps.google.com/maps?q=Plazoleta%20Morasurco%20Gourmet%2C%20Pasto%2C%20Nari%C3%B1o&amp;t=h&amp;z=17&amp;output=embed" loading="lazy" referrerpolicy="no-referrer-when-downgrade" tabindex="-1"></iframe>
    </a>
    <div class="map-tag"><b>Plazoleta Morasurco</b><span>Calle 20 #40-105, Pasto</span><br><a href="https://www.google.com/maps/search/?api=1&amp;query=Plazoleta+Morasurco+Gourmet+Pasto" target="_blank" rel="noopener">Cómo llegar ↗</a></div>
   </div>
